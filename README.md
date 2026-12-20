@@ -326,7 +326,7 @@ Please pay special attention to server cooling before observation.
 ### Excluded condition
 
 ```text
-   NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS.
+2. NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS.
 
    This is a limitation on the scope of the license grant and
    an express reservation of all rights against Excluded Parties,
